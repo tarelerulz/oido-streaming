@@ -38,3 +38,12 @@ Measured on a Pi 400 by replaying 62 recorded phrases (4,500 ms or longer) throu
 400 ms. The stop-word check was not included in those timings; it adds about 123 ms to phrases of 3,000 ms or less (half of the
 recorded phrases) unless `OIDO_KWS_EARLY=1`. Replay with digital silence appended, small sample, not tried on a live microphone.
 Test: a recorded clip through `--wav` into a scratch tmux pane gave the same stop-word result with the setting off and on.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
+- [gpu-port-kit](https://github.com/tarelerulz/gpu-port-kit): tools and measured results for porting models to the Pi 4/400 GPU (Vulkan, V3D)
+- [pi-gpu-asr4all](https://github.com/tarelerulz/pi-gpu-asr4all): asr4all-m speech-to-text on the Pi GPU with hand-written shaders
+- [oido-dictate-deb](https://github.com/tarelerulz/oido-dictate-deb): Debian packages for oido dictation on Raspberry Pi OS
